@@ -1,0 +1,10 @@
+{
+  "name": "TripPlan",
+  "description": "AI 맞춤형 여행 일정 및 실시간 교통, 요금, 위치 기반 정류장 안내 앱",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
